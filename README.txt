@@ -1,5 +1,8 @@
 CARRUGGI — DOWNHILL | ENDLESS MODE
 
+Play online:
+https://carruggi-downhill-endless.vercel.app
+
 Run locally:
 1. Extract this ZIP.
 2. Open the extracted folder in VS Code and use Live Server on index.html, or
